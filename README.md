@@ -1,2 +1,4 @@
 # Domain-Generalization---Retinal-Image-Classification
-**Domain Generalization for Retinal Image Classification using DANN and Mixup to improve cross-dataset robustness and accurate retinal disease diagnosis on unseen domains.**
+**Domain Generalization for Retinal Image Classification**
+
+This capstone project focuses on developing a deep learning model for retinal disease classification that can generalize across different medical datasets. Retinal images collected from different hospitals often vary in camera type, image quality, illumination, and acquisition settings, causing conventional models to perform poorly on unseen data. To address this challenge, the project combines Domain-Adversarial Neural Networks (DANN) and Mixup augmentation to learn disease-relevant features while reducing domain-specific bias. The proposed approach aims to improve the robustness and reliability of retinal disease diagnosis, enabling accurate classification even when tested on images from previously unseen clinical environments.
